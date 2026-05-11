@@ -1,0 +1,23 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/*.db
+backend/previdenciario.db
+
+# Segredos — NUNCA commitar
+backend/.env
+
+# Imagens geradas
+backend/static/images/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+
+# Sistema
+.DS_Store
+*.log
+/tmp/
